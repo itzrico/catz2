@@ -1,0 +1,68 @@
+id,Name,Minimum Life Span,Maximum Life Span,Minimum Weight,Maximum Weight,Temperament,Origin
+1,Abyssinian,14,15,7,10,Active,Egypt
+2,Aegean,9,12,7,10,Affectionate,Greece
+3,American Bobtail,11,15,7,16,Intelligent,United States
+4,American Curl,12,16,5,10,Affectionate,United States
+5,American Shorthair,15,17,8,15,Active,United States
+6,American Wirehair,14,18,8,15,Affectionate,United States
+7,Arabian Mau,12,14,8,16,Affectionate,United Arab Emirates
+8,Australian Mist,12,16,7,15,Lively,Australia
+9,Balinese,10,15,4,10,Playful,United States
+10,Bambino,12,14,4,9, Intelligent,United States
+11,Bengal,12,15,6,12,Alert,United States
+12,Birman,14,15,6,15, Social,France
+13,Bombay,12,16,6,11,Dependent,United States
+14,British Longhair,12,14,8,18,Independent,United Kingdom
+15,British Shorthair,12,17,12,20,Patient,United Kingdom
+16,Burmese,15,16,6,12, Interactive,Burma
+17,Burmilla,10,15,6,13, Social,United Kingdom
+18,California Spangled,10,14,10,15,Curious,United States
+19,Chantilly-Tiffany,14,16,7,12,Demanding,United States
+20,Chartreux,12,15,6,15,Playful,France
+21,Chausie,12,14,7,15,Social,Egypt
+22,Cheetoh,12,14,8,15,Gentle,United States
+23,Colorpoint Shorthair,12,16,4,10,Intelligent,United States
+24,Cornish Rex,11,14,5,9,Active,United Kingdom
+25,Cymric,8,14,8,13,Gentle,Canada
+26,Cyprus,12,15,8,16,Social,Cyprus
+27,Devon Rex,10,15,5,10, Mischievous,United Kingdom
+28,Donskoy,12,15,10,12, Social,Russia
+29,Dragon Li,12,15,9,12, Loving,China
+30,Egyptian Mau,18,20,6,14,Agile,Egypt
+31,European Burmese,10,15,7,14,Sweet,Burma
+32,Exotic Shorthair,12,15,7,14,Quiet,United States
+33,Havana Brown,10,15,6,10, Demanding,United Kingdom
+34,Himalayan,9,15,7,14, Quiet,United States
+35,Japanese Bobtail,14,16,5,10, Agile,Japan
+36,Javanese,10,12,5,10, Devoted,United States
+37,Khao Manee,10,12,8,12, Talkative,Thailand
+38,Korat,10,15,7,11,Trainable,Thailand
+39,Kurilian,15,20,8,15,clever,Russia
+40,LaPerm,10,15,6,10, Quiet,Thailand
+41,Maine Coon,12,15,12,18,Adaptable,United States
+42,Malayan,12,18,6,13, Interactive,United Kingdom
+43,Manx,12,14,7,13, Playful,Isle of Man
+44,Munchkin,10,15,5,9, Playful,United States
+45,Nebelung,11,16,7,11, Shy,United States
+46,Norwegian Forest Cat,12,16,8,16,Lively,Norway
+47,Ocicat,12,14,7,15,Lively,United States
+48,Oriental,12,14,5,10, Affectionate,United States
+49,Persian,14,15,9,14,Sedate,Iran (Persia)
+50,Pixie-bob,13,16,8,17,Intelligent,United States
+51,Ragamuffin,12,16,8,20,Calm,United States
+52,Ragdoll,12,17,12,20,Easygoing,United States
+53,Russian Blue,10,16,5,11,Dependent,Russia
+54,Savannah,17,20,8,25,Adventurous,United States
+55,Scottish Fold,11,14,5,11, Sweet,United Kingdom
+56,Selkirk Rex,14,15,6,16,Patient,United States
+57,Siamese,12,15,8,15,Clever,Thailand
+58,Siberian,12,15,8,16, Loyal,Russia
+59,Singapura,12,15,5,8,Easy Going,Singapore
+60,Snowshoe,14,19,7,12,Sweet-tempered,United States
+61,Somali,12,16,6,12,Tenacious,Somalia
+62,Sphynx,12,14,6,12,Inquisitive,Canada
+63,Tonkinese,14,16,6,12, Outgoing,Canada
+64,Toyger,12,15,7,15,Intelligent,United States
+65,Turkish Angora,15,18,5,10, Clever,Turkey
+66,Turkish Van,12,17,7,20, Energetic,Turkey
+67,York Chocolate,13,15,12,18, Friendly,United States
